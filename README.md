@@ -45,5 +45,5 @@ No keys or credentials are stored in this repository.
 
 I build custom AI agents, API integrations and automation for businesses.
 
-- [LinkedIn](https://www.linkedin.com/in/andranik-karapetyan-a5670617b)
+- [LinkedIn](https://www.linkedin.com/in/andranik-karapetyan-ai)
 - [Upwork](https://www.upwork.com/freelancers/~015472c26c45b3070d)
